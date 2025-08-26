@@ -1,0 +1,106 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+}
+
+/* Header */
+.header {
+  background-color: green;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Navigation */
+.nav {
+  background-color: #333;
+  padding: 10px;
+  text-align: center;
+}
+.nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hero section */
+.hero {
+  background-color: #e6ffe6;
+  text-align: center;
+  padding: 50px 20px;
+}
+.hero h2 {
+  margin-bottom: 10px;
+}
+
+/* Categories */
+.categories {
+  padding: 20px;
+  text-align: center;
+}
+.category-box {
+  display: inline-block;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 150px;
+  margin: 10px;
+  padding: 15px;
+}
+.category-box h3 {
+  margin-bottom: 10px;
+}
+
+.services {
+  width: 100%;
+  background-color: rgb(24, 158, 53);
+  display: flex;
+  justify-content: center;  /* center the whole group */
+  gap: 60px;                /* space between items */
+  align-items: center;
+  color: white;
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  padding: 30px 0;
+}
+
+/* Each service box */
+.services > div {
+  text-align: center;
+}
+
+/* Icons */
+.services i {
+  font-size: 30px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.drink h4{
+    padding-right: ;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Footer */
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  height: 200px;
+}
